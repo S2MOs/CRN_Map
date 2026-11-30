@@ -1,0 +1,32 @@
+# Environment for the network generation, phase-shift, network refinement
+# and MS/MS prediction notebooks.
+#
+# Not included (install separately):
+#   - NorthNet  (network generation and refinement notebooks)
+#   - CFM-ID 4  (MS/MS prediction notebook, runs in WSL)
+#   - FIORA     (MS/MS prediction notebook, has its own conda environment)
+#
+# NorthNet's layouts "sfdp" and "neato" are Graphviz engines: Install Graphviz separately
+#
+# Create:  conda env create -f environment.yml
+# Use:     conda activate reaction-network
+name: perturbation-crn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas>=2.0
+  - scipy>=1.9
+  - matplotlib>=3.7
+  - seaborn>=0.12
+  - pillow
+  - rdkit>=2023.03
+  - networkx>=3.0
+  - openpyxl
+  - pyarrow
+  - pyyaml
+  - jupyterlab
+  - ipykernel
+  - graphviz
+  - pygraphviz

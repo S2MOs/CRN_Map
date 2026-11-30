@@ -1,0 +1,29 @@
+network-name: moran-krebs
+network-description: Krebs-like CRN
+reaction-smarts-file: reaction_SMARTS_templates.tsv
+# Surround SMILES with "" ensures that they are parsed as strings.
+initiator-smiles:
+  - "O=CC(=O)O"
+  - "CC(=O)C(=O)O"
+#  - "O=C(O)C(=O)CC(O)C(=O)O"
+
+iterations: 5
+reaction-rules:
+  - aldol_simple_CH3
+  - aldol_simple_CH2
+  - retro_aldol_simple_CH3
+  - retro_aldol_simple_CH2
+  - dehydration_CH2
+  - hydration_CH2
+  - alkene_hydrogenation
+  - alkene_formation
+  - oxy_decarboxylation
+  - neutr_decarboxylation
+  - aldehyde_reduction
+  - aldehyde_oxidation
+  - secondary_alcohol_oxidation
+  - primary_alcohol_oxidation
+  - aldol_alpha_keto_CH3
+  - aldol_alpha_keto_CH2
+  - retro_aldol_alpha_keto_CH3
+  - retro_aldol_alpha_keto_CH2
